@@ -1,0 +1,7 @@
+name: day-counter
+id: day-counter
+version: 0.1.0
+project: /Users/kyc/src/mc-mods/day-counter
+minecraft: 1.21.11
+loader: 0.19.3
+loom: 1.17.11

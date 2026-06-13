@@ -1,0 +1,1 @@
+Documentation: https://docs.fabricmc.net/develop/getting-started/creating-a-project
