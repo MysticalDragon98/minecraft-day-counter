@@ -34,7 +34,7 @@ public class DayCounterMod implements ClientModInitializer {
             return;
         }
 
-        long currentDay = getCurrentDay(level.getDayTime());
+        long currentDay = getCurrentDay(level.getOverworldClockTime());
         if (!wasInGame || currentDay != lastAnnouncedDay) {
             showDayTitle(client, currentDay);
             wasInGame = true;
